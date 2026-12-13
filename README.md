@@ -2,6 +2,14 @@
 
 A small film tracker with add, search, filter and watched states.
 
+## Screenshots
+
+### Homepage
+![Homepage](./assets/screenshots/homepage.png)
+
+### Mobile view
+![Mobile view](./assets/screenshots/mobile.png)
+
 ## Features
 
 - Add a film with a title, year and genre
